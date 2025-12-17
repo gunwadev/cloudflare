@@ -1,0 +1,9 @@
+apps:
+   example_app:
+    name: "Example App"
+    domain: "example.$domain_1"
+    type: "self_hosted"
+    session_duration: "24h"
+    app_launcher_visible: true
+    policies:
+      - id: "emails_policy"

@@ -1,0 +1,48 @@
+# Terraform files to ignore
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+*.plan
+crash.log
+
+# If you have specific, non-sensitive tfvars files you DO want to commit, 
+# add an exception with a preceding exclamation mark, e.g.:
+#!terraform.tfvars.sample
+
+# Cloudflare / Tunnel
+# Specific tunnel token files seen in your project
+tunnel-token.yaml
+*token*
+*.pem
+*.cert
+*.key
+
+# Kubernetes / Secrets
+kubeconfig
+config
+secret.yaml
+secrets.yaml
+*.secret.yaml
+
+# Environment Variables
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# App Configuration (Local only)
+apps/apps-config.yml
+
+# IDE Context
+.cursor/*
+.vscode/*
