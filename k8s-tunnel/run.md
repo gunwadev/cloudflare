@@ -2,6 +2,8 @@
 
 This directory contains resources to deploy a Cloudflare Tunnel (cloudflared) inside a Kubernetes cluster. This allows you to expose internal services (like the provided `httpbin` example) to the internet securely via Cloudflare Zero Trust, without opening ports on your firewall.
 
+> **Note:** This setup is running on a **K3s cluster on Raspberry Pis**. The example manifests (based on Cloudflare's documentation) have been slightly modified to ensure compatibility with this environment (ARM architecture support).
+
 ## Prerequisites
 
 Before proceeding, ensure you have:
